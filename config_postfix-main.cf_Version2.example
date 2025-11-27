@@ -1,0 +1,14 @@
+# Postfix API Processor Settings
+# Add these to /etc/postfix/main.cf
+
+# Transport maps for routing
+transport_maps = hash:/etc/postfix/transport
+
+# Queue lifetime and retry settings
+bounce_queue_lifetime = 5d
+maximal_queue_lifetime = 5d
+
+# Retry timing
+minimal_backoff_time = 300s      # 5 minutes
+maximal_backoff_time = 4000s     # ~1 hour
+queue_run_delay = 300s           # Process queue every 5 minutes

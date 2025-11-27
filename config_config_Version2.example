@@ -1,0 +1,16 @@
+# Postfix API Processor Configuration
+
+# API Endpoints
+API_ENDPOINT="https://api.example.com/emails"
+SAML_TOKEN_ENDPOINT="https://auth.example.com/token"
+
+# Authentication credentials
+CLIENT_ID="your_client_id_here"
+CLIENT_SECRET="your_client_secret_here"
+
+# Token settings (in seconds)
+TOKEN_VALIDITY=1800        # 30 minutes
+TOKEN_REFRESH=1500         # Refresh after 25 minutes
+
+# Logging
+LOG_FILE="/var/log/postfix-api-sender.log"

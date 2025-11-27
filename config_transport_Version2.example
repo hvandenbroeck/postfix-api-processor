@@ -1,0 +1,16 @@
+# Postfix Transport Routing
+# Copy this to /etc/postfix/transport and customize
+# Then run: postmap /etc/postfix/transport
+
+# Route entire domain to API processor
+example.com              api-processor:
+
+# Route all addresses at domain
+@example.com             api-processor:
+
+# Route specific user
+user@example.com         api-processor:
+
+# Multiple domains
+domain1.com              api-processor:
+domain2.com              api-processor:

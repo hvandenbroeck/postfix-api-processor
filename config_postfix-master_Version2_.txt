@@ -1,0 +1,6 @@
+# API processor transport
+# Add this to /etc/postfix/master.cf
+
+api-processor unix - n n - - pipe
+  flags=Rq user=postfix argv=/usr/local/bin/process-email-sync.sh
+  time_limit=120s
